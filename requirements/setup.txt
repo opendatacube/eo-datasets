@@ -14,7 +14,7 @@ coverage[toml]==7.16.2
     # via pytest-cov
 distlib==0.4.4
     # via virtualenv
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
